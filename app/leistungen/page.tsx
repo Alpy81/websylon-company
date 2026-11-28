@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "Leistungen",
   description:
-    "Full-Service Webentwicklung aus einer Hand – Web-Design, Full-Stack Development, E-Commerce, SEO & mehr.",
+    "Web & App-Entwicklung aus einer Hand – Web-Design, Full-Stack Development, App-Entwicklung für iOS und Android, Relaunch, SEO und Wartung.",
 };
 
 /* ── Leistungs-Icons ── */
@@ -18,7 +18,8 @@ const IconMonitor = () => (
     stroke="currentColor"
     strokeWidth="1.5"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <rect x="2" y="3" width="20" height="14" rx="2" />
     <path d="M8 21h8M12 17v4" />
   </svg>
@@ -32,26 +33,13 @@ const IconCode = () => (
     stroke="currentColor"
     strokeWidth="1.5"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <polyline points="16 18 22 12 16 6" />
     <polyline points="8 6 2 12 8 18" />
   </svg>
 );
-const IconCart = () => (
-  <svg
-    width="28"
-    height="28"
-    viewBox="0 0 24 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.5"
-    strokeLinecap="round"
-    strokeLinejoin="round">
-    <circle cx="9" cy="21" r="1" />
-    <circle cx="20" cy="21" r="1" />
-    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
-  </svg>
-);
+
 const IconPhone = () => (
   <svg
     width="28"
@@ -61,7 +49,8 @@ const IconPhone = () => (
     stroke="currentColor"
     strokeWidth="1.5"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <rect x="5" y="2" width="14" height="20" rx="2" />
     <line x1="12" y1="18" x2="12.01" y2="18" />
   </svg>
@@ -75,7 +64,8 @@ const IconChart = () => (
     stroke="currentColor"
     strokeWidth="1.5"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <line x1="18" y1="20" x2="18" y2="10" />
     <line x1="12" y1="20" x2="12" y2="4" />
     <line x1="6" y1="20" x2="6" y2="14" />
@@ -90,18 +80,36 @@ const IconGear = () => (
     stroke="currentColor"
     strokeWidth="1.5"
     strokeLinecap="round"
-    strokeLinejoin="round">
+    strokeLinejoin="round"
+  >
     <circle cx="12" cy="12" r="3" />
     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
   </svg>
 );
+const IconRefresh = () => (
+  <svg
+    width="28"
+    height="28"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <polyline points="23 4 23 10 17 10" />
+    <polyline points="1 20 1 14 7 14" />
+    <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+  </svg>
+);
 
+// Änderung: komplettes Array leistungen
 const leistungen = [
   {
     id: "webdesign",
     icon: <IconMonitor />,
     title: "Web-Design",
-    desc: "Modernes, conversion-optimiertes Design das Ihre Marke perfekt repräsentiert – responsiv, barrierefrei und auf allen Geräten überzeugend.",
+    desc: "Modernes, conversion-optimiertes Design, das Ihre Marke perfekt repräsentiert – responsiv, barrierefrei, übersichtlich und auf allen Geräten überzeugend.",
     features: [
       "Responsive Design für alle Geräte",
       "UX/UI-Optimierung",
@@ -112,8 +120,8 @@ const leistungen = [
   {
     id: "fullstack",
     icon: <IconCode />,
-    title: "Full-Stack Development",
-    desc: "Skalierbare Web-Applikationen von Frontend bis Backend – mit modernsten Technologien, sauberem Code und maximaler Performance.",
+    title: "Full-Stack Developing",
+    desc: "Skalierbare Web-Applikationen vom Frontend bis hin zum Backend – mit modernsten Technologien, sauberem Code sowie maximaler Performance ausgestattet.",
     features: [
       "React, Vue, Next.js",
       "Node.js, Python, PHP",
@@ -122,34 +130,34 @@ const leistungen = [
     ],
   },
   {
-    id: "ecommerce",
-    icon: <IconCart />,
-    title: "E-Commerce",
-    desc: "Vollständige Online-Shop-Lösungen mit reibungsloser Zahlungsabwicklung, Lagerverwaltung und Analytics – bereit zum Verkaufen.",
+    id: "apps",
+    icon: <IconPhone />,
+    title: "App-Entwicklung",
+    desc: "Plattformübergreifende Apps für iOS und Android mit React Native und Expo – mit einer gemeinsamen Codebasis, schnell umgesetzt und mit nativem Look and Feel.",
     features: [
-      "Shopify & WooCommerce",
-      "Payment-Gateways Integration",
-      "Inventory Management",
-      "Analytics & Conversion-Tracking",
+      "React Native & Expo",
+      "iOS & Android aus einer Codebasis",
+      "Push-Notifications",
+      "Veröffentlichung in den Stores",
     ],
   },
   {
-    id: "mobile",
-    icon: <IconPhone />,
-    title: "Progressive Web Apps",
-    desc: "Moderne Web-Apps, die sich wie native Apps anfühlen – installierbar, offline-fähig und auf allen Plattformen performant mit hoher Qualität. Hier werden Unterschiede sichtbar.",
+    id: "relaunch",
+    icon: <IconRefresh />,
+    title: "Relaunch & Redesign",
+    desc: "Ihre bestehende Website oder App wird modernisiert – schneller, übersichtlicher und technisch auf dem neuesten Stand, ohne dass Ihre Inhalte verloren gehen.",
     features: [
-      "iOS & Android kompatibel",
-      "Offline-Funktionalität (PWA)",
-      "App-Design & UX",
-      "Push-Notifications",
+      "Analyse des Bestands",
+      "Modernes Redesign",
+      "Performance-Optimierung",
+      "Umzug mit SEO-Erhalt",
     ],
   },
   {
     id: "seo",
     icon: <IconChart />,
     title: "SEO & Marketing",
-    desc: "Ihre Website wird nur gefunden wenn sie ranking-optimiert ist. Wir sorgen für Sichtbarkeit und Nachhaltigkeit – technisch und inhaltlich auf den oberen Reihen",
+    desc: "Ihre Website wird nur gefunden, wenn sie ranking-optimiert ist. Wir sorgen für Sichtbarkeit – technisch und inhaltlich zeitgemäß.",
     features: [
       "Google Rankings verbessern",
       "Keyword-Optimierung",
@@ -158,15 +166,15 @@ const leistungen = [
     ],
   },
   {
-    id: "cms",
+    id: "wartung",
     icon: <IconGear />,
-    title: "CMS & Wartung",
-    desc: "Mit modernen Content-Management-Systemen, pflegen Sie Ihre Website selbst – einfach, intuitiv und ohne technisches Wissen. Genießen Sie großtmögliche Flexibilität",
+    title: "Wartung & Support",
+    desc: "Damit Ihre Website oder App dauerhaft sicher und aktuell bleibt – mit regelmäßigen Updates, Backups und schneller Hilfe bei Fragen.",
     features: [
-      "WordPress & Strapi",
-      "Einfache Content-Pflege",
-      "Schulung & persönlicher Support",
-      "Langfristige Wartung & Updates",
+      "Updates & Sicherheit",
+      "Backups & Monitoring",
+      "Laufende Anpassungen",
+      "Headless-CMS (Strapi) auf Anfrage",
     ],
   },
 ];
@@ -190,7 +198,7 @@ const prozessSteps = [
   {
     number: "04",
     title: "Launch & Support",
-    text: "Nach ausführlichem Testing geht Ihre Website live. Wir begleiten Sie auch danach langfristig.",
+    text: "Nach ausführlichem Testing geht Ihre Website live oder Ihre App in den Store. Wir begleiten Sie auch danach langfristig.",
   },
 ];
 
@@ -205,7 +213,7 @@ export default function Leistungen() {
             Was wir bieten
           </div>
           <h1 className={styles.heroTitle}>
-            Full-Service Webentwicklung <br />
+            Full-Service Web & App-Entwicklung <br />
             <span className={styles.heroTitleAccent}>aus einer Hand</span>
           </h1>
           <p className={styles.heroSubtext}>

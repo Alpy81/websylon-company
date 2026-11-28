@@ -23,22 +23,45 @@ const leistungenPreview = [
     href: "/leistungen#fullstack",
   },
   {
-    icon: "🛒",
-    title: "E-Commerce",
-    desc: "Vollständige Online-Shop-Lösungen mit reibungsloser Zahlungsabwicklung, Lagerverwaltung und Analytics – bereit zum Verkaufen.",
+    icon: "📱",
+    title: "App-Entwicklung",
+    desc: "Plattformübergreifende Apps für iOS und Android – mit einer gemeinsamen Codebasis, schnell umgesetzt und passend zu Ihrer Marke.",
     features: [
-      "Shopify, WooCommerce",
-      "Payment-Gateways",
-      "Analytics & Tracking",
+      "React Native & Expo",
+      "iOS & Android",
+      "Veröffentlichung in den Stores",
     ],
-    href: "/leistungen#ecommerce",
+    href: "/leistungen#apps",
   },
+  {
+    icon: "🔄",
+    title: "Relaunch & Redesign",
+    desc: "Ihre bestehende Website oder App wird modernisiert – schneller, übersichtlicher und technisch auf dem neuesten Stand, ohne dass Ihre Inhalte verloren gehen.",
+    features: [
+      "Modernes Redesign",
+      "Performance-Optimierung",
+      "Sicherer Umzug mit SEO-Erhalt",
+    ],
+    href: "/leistungen#relaunch",
+  },
+
   {
     icon: "🔍",
     title: "SEO & Marketing",
     desc: "Ihre Website wird nur gefunden, wenn sie auch ranking-optimiert ist. Wir sorgen für Sichtbarkeit – technisch und inhaltlich.",
     features: ["Google Rankings", "Technical SEO", "Local SEO"],
     href: "/leistungen#seo",
+  },
+  {
+    icon: "🛠️",
+    title: "Wartung & Support",
+    desc: "Damit Ihre Website oder App dauerhaft sicher und aktuell bleibt – mit regelmäßigen Updates, Backups und schneller Hilfe bei Fragen.",
+    features: [
+      "Updates & Sicherheit",
+      "Backups & Monitoring",
+      "Laufende Anpassungen",
+    ],
+    href: "/leistungen#wartung",
   },
 ];
 
@@ -47,7 +70,7 @@ const portfolioPreview = [
     image: "/images/demo-fitness.png",
     tag: "Fitness & Sport",
     title: "Fitness Studio Website",
-    text: "Moderne Website für ein Fitnessstudio mit Kursplan, Online-Anmeldung und Shop.",
+    text: "Moderne Website für ein Fitnessstudio mit Kursplan, Online-Anmeldung und Buchungssystem.",
     href: "https://fitness-club-demo.vercel.app",
   },
   {
@@ -61,7 +84,7 @@ const portfolioPreview = [
     image: "/images/demo-steuerkanzlei.jpg",
     tag: "Recht & Finanzen",
     title: "Steuerkanzlei Website",
-    text: "Seriöser und vertrauenswürdiger Auftritt für eine moderne Steuerkanzlei.",
+    text: "Seriöser und vertrauenswürdiger Auftritt für eine moderne Steuerkanzlei mit großzügiger Übersicht.",
     href: "https://tax-office-demo.vercel.app",
   },
   {
@@ -91,8 +114,8 @@ export default function Home() {
               hinterlassen.
             </h1>
             <p className={styles.heroSubtext}>
-              Wir entwickeln Websites, Online-Shops und Apps für Unternehmen,
-              die mehr wollen als nur online präsent zu sein.
+              Wir entwickeln Webseiten und Apps für Unternehmen, die mehr wollen
+              als nur online präsent zu sein.
             </p>
             <div className={styles.heroActions}>
               <Link href="/kontakt" className={styles.btnPrimary}>
@@ -118,7 +141,7 @@ export default function Home() {
           <div className={styles.leistungenHeader}>
             <span className={styles.leistungenBadge}>Was wir bieten</span>
             <h2 className={styles.leistungenTitle}>
-              Full-Service Webentwicklung{" "}
+              Full-Service Web & App-Entwicklung{" "}
               <span className={styles.leistungenTitleAccent}>
                 aus einer Hand
               </span>
@@ -158,30 +181,18 @@ export default function Home() {
       <section className={styles.warum}>
         <div className={styles.warumInner}>
           <div className={styles.warumContent}>
-            <span className={styles.warumBadge}>Warum Websylon</span>
+            <span className={styles.warumBadge}>Warum xyliviatec</span>
             <h2 className={styles.warumTitle}>
               Mehr als nur eine{" "}
-              <span className={styles.warumTitleAccent}>Website</span>
+              <span className={styles.warumTitleAccent}>
+                Lösung von der Stange
+              </span>
             </h2>
             <p className={styles.warumText}>
-              Wir bauen keine Standard-Lösungen. Jedes Projekt wird individuell
-              entwickelt – mit Leidenschaft, technischer Exzellenz und einem
-              klaren Fokus auf Ihre Ziele.
+              Wir bauen keine Standard-Lösungen. Jede Website und jede App wird
+              individuell entwickelt – mit Leidenschaft, technischer Exzellenz
+              und einem klaren Fokus auf Ihre Ziele.
             </p>
-            <div className={styles.warumStats}>
-              <div className={styles.warumStat}>
-                <span className={styles.warumStatNumber}>25+</span>
-                <span className={styles.warumStatLabel}>Jahre Erfahrung</span>
-              </div>
-              <div className={styles.warumStat}>
-                <span className={styles.warumStatNumber}>100%</span>
-                <span className={styles.warumStatLabel}>Individuell</span>
-              </div>
-              <div className={styles.warumStat}>
-                <span className={styles.warumStatNumber}>∞</span>
-                <span className={styles.warumStatLabel}>Support</span>
-              </div>
-            </div>
             <div className={styles.warumCta}>
               <Link href="/ueber-uns" className={styles.warumCtaBtn}>
                 Mehr über uns →
@@ -193,7 +204,7 @@ export default function Home() {
               {
                 icon: "🎯",
                 title: "Individuelle Lösungen",
-                text: "Keine Templates. Jede Website wird von Grund auf nach Ihren Anforderungen entwickelt.",
+                text: "Keine Templates. Jede Website und jede App wird von Grund auf nach Ihren Anforderungen entwickelt.",
               },
               {
                 icon: "⚡",
@@ -232,8 +243,8 @@ export default function Home() {
               <span className={styles.branchenTitleAccent}>unsere Stärke</span>
             </h2>
             <p className={styles.branchenSubtext}>
-              Maßgeschneiderte Weblösungen für verschiedene Branchen – wir
-              kennen die Anforderungen Ihres Marktes.
+              Maßgeschneiderte Web- und App-Lösungen für verschiedene Branchen –
+              wir kennen die Anforderungen Ihres Marktes.
             </p>
           </div>
           <div className={styles.branchenGrid}>
@@ -245,8 +256,8 @@ export default function Home() {
               },
               {
                 icon: "🛍️",
-                title: "E-Commerce",
-                text: "Online-Handel, Einzelhandel, Kaufhäuser & Lebensmittelmärkte.",
+                title: "Handel",
+                text: "Einzelhandel, Fachgeschäfte & lokale Händler mit starkem Webauftritt.",
               },
               {
                 icon: "🍽️",
@@ -404,8 +415,8 @@ export default function Home() {
             <span className={styles.ctaBannerTitleAccent}>besten Auftritt</span>
           </h2>
           <p className={styles.ctaBannerText}>
-            Lassen Sie uns gemeinsam eine Website entwickeln, die Ihre Kunden
-            begeistert und Ihr Geschäft voranbringt.
+            Lassen Sie uns gemeinsam eine Website oder App entwickeln, die Ihre
+            Kunden begeistert und Ihr Geschäft voranbringt.
           </p>
           <div className={styles.ctaBannerActions}>
             <Link href="/kontakt" className={styles.ctaBannerBtnPrimary}>
