@@ -28,10 +28,6 @@ const techStack = [
     ],
   },
   {
-    title: "Datenbanken",
-    items: ["MongoDB", "PostgreSQL & MySQL", "Firebase", "Redis"],
-  },
-  {
     title: "App-Entwicklung",
     items: [
       "React Native & Expo",
@@ -40,12 +36,16 @@ const techStack = [
       "App Store & Google Play",
     ],
   },
+  {
+    title: "Datenbanken",
+    items: ["MongoDB", "PostgreSQL & MySQL", "Firebase", "Redis"],
+  },
 ];
 
 const whyItems = [
   {
     title: "Individuelle Lösungen",
-    text: "Keine Standard-Templates. \nJede Website und jede App wird von Grund auf nach Ihren Anforderungen entwickelt – einzigartig wie Ihr Unternehmen.",
+    text: "Keine Standard-Templates. \nJede Website und jede App wird von Grund auf nach Ihren Anforderungen entwickelt – einzigartig wie Ihr Unternehmen. Ihre Marke steht im Mittelpunkt.",
   },
   {
     title: "Modernste Technologien",
@@ -53,19 +53,19 @@ const whyItems = [
   },
   {
     title: "Persönliche Betreuung",
-    text: "Von der ersten Idee bis zum Launch und darüber hinaus – Sie haben immer einen direkten Ansprechpartner an Ihrer Seite.",
+    text: "Von der ersten Idee bis zum Launch und darüber hinaus – Sie haben immer einen direkten Ansprechpartner an Ihrer Seite. Ihre Fragen werden schnell und verständlich beantwortet. So wissen Sie jederzeit, wie der Stand Ihres Projekts ist.",
   },
   {
     title: "Transparente Kommunikation",
-    text: "Keine versteckten Kosten, keine Überraschungen. Faire Preise und klare Absprachen von Anfang an.",
+    text: "Keine versteckten Kosten, keine Überraschungen. Faire Preise und klare Absprachen von Anfang an. Sie wissen schon vor dem Start, womit Sie rechnen können. Transparente Kommunikation von Anfang an.",
   },
   {
     title: "Langfristiger Support",
-    text: "Unsere Zusammenarbeit endet nicht beim Launch. Auf Wunsch begleiten wir Sie mit Wartung, Updates und Support langfristig.",
+    text: "Unsere Zusammenarbeit endet nicht beim Launch. Auf Wunsch begleiten wir Sie mit Wartung, Updates und Support langfristig. So bleibt Ihr Projekt sicher und auf dem neuesten Stand.",
   },
   {
     title: "Schnelle Umsetzung",
-    text: "Effiziente Prozesse und klare Strukturen ermöglichen es uns, Ihr Projekt termingerecht und ohne Qualitätsverlust zu liefern.",
+    text: "Effiziente Prozesse und klare Strukturen ermöglichen es uns, Ihr Projekt termingerecht und ohne Qualitätsverlust zu liefern. Gemeinsam legen wir vorab einen realistischen Zeitplan fest.",
   },
 ];
 
@@ -194,9 +194,14 @@ export default function UeberUns() {
             <h2 className={styles.sectionTitle}>Was uns unterscheidet</h2>
           </div>
           <div className={styles.whyGrid}>
-            {whyItems.map((item) => (
+            {whyItems.map((item, i) => (
               <div key={item.title} className={styles.whyCard}>
-                <h3 className={styles.whyCardTitle}>{item.title}</h3>
+                <h3 className={styles.whyCardTitle}>
+                  <span className={styles.whyNumber} aria-hidden="true">
+                    0{i + 1}
+                  </span>
+                  {item.title}
+                </h3>
                 <p className={styles.whyCardText}>{item.text}</p>
               </div>
             ))}
