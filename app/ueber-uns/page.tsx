@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "Über uns",
   description:
-    "Erfahren Sie mehr über Websylon – Ihr Partner für professionelle Webentwicklung mit über 25 Jahren kombinierter Erfahrung.",
+    "Erfahren Sie mehr über xyliviatec – Ihr Partner für professionelle Web- und App-Entwicklung.",
 };
 
 const techStack = [
@@ -32,44 +32,38 @@ const techStack = [
     items: ["MongoDB", "PostgreSQL & MySQL", "Firebase", "Redis"],
   },
   {
-    title: "Tools & Deployment",
+    title: "App-Entwicklung",
     items: [
-      "Git & GitHub",
-      "Docker",
-      "AWS, Netlify, Vercel",
-      "CI/CD Pipelines",
+      "React Native & Expo",
+      "TypeScript",
+      "iOS & Android",
+      "App Store & Google Play",
     ],
   },
 ];
 
 const whyItems = [
   {
-    icon: "🎯",
     title: "Individuelle Lösungen",
-    text: "Keine Standard-Templates. Jede Website wird von Grund auf nach Ihren Anforderungen entwickelt – einzigartig wie Ihr Unternehmen.",
+    text: "Keine Standard-Templates. \nJede Website und jede App wird von Grund auf nach Ihren Anforderungen entwickelt – einzigartig wie Ihr Unternehmen.",
   },
   {
-    icon: "⚡",
     title: "Modernste Technologien",
-    text: "Wir setzen auf zukunftssichere Tech-Stacks und Best Practices – für maximale Performance, Sicherheit und Wartbarkeit.",
+    text: "Wir setzen auf zukunftssichere Technologien und Best Practices – für maximale Performance, Sicherheit und Wartbarkeit. So bleibt Ihre Website oder App auch in Zukunft schnell und erweiterbar.",
   },
   {
-    icon: "🤝",
     title: "Persönliche Betreuung",
     text: "Von der ersten Idee bis zum Launch und darüber hinaus – Sie haben immer einen direkten Ansprechpartner an Ihrer Seite.",
   },
   {
-    icon: "💬",
     title: "Transparente Kommunikation",
     text: "Keine versteckten Kosten, keine Überraschungen. Faire Preise und klare Absprachen von Anfang an.",
   },
   {
-    icon: "🔧",
     title: "Langfristiger Support",
-    text: "Unsere Zusammenarbeit endet nicht beim Launch. Wir begleiten Sie mit Wartung, Updates und Support dauerhaft.",
+    text: "Unsere Zusammenarbeit endet nicht beim Launch. Auf Wunsch begleiten wir Sie mit Wartung, Updates und Support langfristig.",
   },
   {
-    icon: "🚀",
     title: "Schnelle Umsetzung",
     text: "Effiziente Prozesse und klare Strukturen ermöglichen es uns, Ihr Projekt termingerecht und ohne Qualitätsverlust zu liefern.",
   },
@@ -91,8 +85,8 @@ export default function UeberUns() {
             <span className={styles.heroTitleAccent}>Exzellenz</span>
           </h1>
           <p className={styles.heroSubtext}>
-            Websylon steht für professionelle Webentwicklung mit einem klaren
-            Fokus: Ihre Vision zum Leben erwecken.
+            Xyliviatec steht für professionelle Web- und App-Entwicklung mit
+            einem klaren Fokus: Ihre Vision zum Leben erwecken.
           </p>
         </div>
       </section>
@@ -106,23 +100,22 @@ export default function UeberUns() {
               Technologie trifft Leidenschaft
             </h2>
             <p className={styles.sectionText}>
-              <strong>WEBSYLON</strong> steht für professionelle Webentwicklung
-              mit einem klaren Fokus: Ihre Vision zum Leben erwecken. Unser Team
-              vereint eine Gesamterfahrung von über 25 Jahren in der
-              Softwareentwicklung. Wir gestalten digitale Lösungen, die nicht
-              nur technisch überzeugen, sondern echte Mehrwerte schaffen – mit
-              maßgeschneiderten Ergebnissen, die sich nach Ihren individuellen
-              Vorstellungen richten.
+              <strong>XYLIVIATEC</strong> verbindet Technik mit Leidenschaft:
+              Aus Ihrer Idee entsteht eine digitale Lösung, die nicht nur
+              technisch überzeugt, sondern echten Mehrwert schafft – ob als
+              Website oder als App. Dabei richten wir uns konsequent nach Ihren
+              individuellen Vorstellungen.
             </p>
           </div>
 
           <div className={styles.highlights}>
             <div className={styles.highlightBox}>
               <span className={styles.highlightIcon}>🏆</span>
-              <h3 className={styles.highlightTitle}>25+ Jahre Erfahrung</h3>
+              <h3 className={styles.highlightTitle}>Langjährige Expertise</h3>
               <p className={styles.highlightText}>
-                Unser Team verfügt über eine kombinierte Expertise seit 1999 –
-                von klassischer Webentwicklung bis zu modernsten Technologien.
+                Wir bringen eine langjährige Erfahrung in der IT mit – von
+                klassischer Webentwicklung bis zur plattformübergreifenden
+                App-Entwicklung mit modernsten Technologien.
               </p>
             </div>
             <div className={styles.highlightBox}>
@@ -131,9 +124,9 @@ export default function UeberUns() {
                 Innovation mit Präzision
               </h3>
               <p className={styles.highlightText}>
-                Webentwicklung ist nicht nur unser Beruf – es ist unsere
-                Passion. Wir setzen Ihre Wünsche mit Hingabe und technischer
-                Exzellenz um.
+                Web- und App-Entwicklung ist nicht nur unser Beruf – es ist
+                unsere Passion. Wir setzen Ihre Wünsche mit Hingabe und
+                technischer Exzellenz um.
               </p>
             </div>
           </div>
@@ -153,9 +146,9 @@ export default function UeberUns() {
           <p className={styles.missionText}>
             Wir glauben, dass jedes Unternehmen – vom Start-up über den
             Mittelstand bis hin zum Großunternehmen – eine einzigartige
-            Online-Präsenz verdient. Unsere Mission ist es, individuelle
-            Weblösungen zu entwickeln, die Ihre Marke stärken und Ihr Geschäft
-            voranbringen.
+            Online-Präsenz verdient. Unsere Mission ist es, individuelle Web-
+            und App-Lösungen zu entwickeln, die Ihre Marke stärken und Ihr
+            Geschäft voranbringen.
           </p>
         </div>
       </section>
@@ -193,18 +186,16 @@ export default function UeberUns() {
         </div>
       </section>
 
-      {/* ── Warum Websylon ── */}
+      {/* ── Warum xyliviatec ── */}
       <section className={styles.why}>
         <div className={styles.whyInner}>
           <div className={styles.whyHeader}>
-            <span className={styles.sectionLabel}>Warum Websylon</span>
+            <span className={styles.sectionLabel}>Warum xyliviatec</span>
             <h2 className={styles.sectionTitle}>Was uns unterscheidet</h2>
           </div>
           <div className={styles.whyGrid}>
-            {whyItems.map((item, i) => (
+            {whyItems.map((item) => (
               <div key={item.title} className={styles.whyCard}>
-                <span className={styles.whyNumber}>0{i + 1}</span>
-                <span className={styles.whyIcon}>{item.icon}</span>
                 <h3 className={styles.whyCardTitle}>{item.title}</h3>
                 <p className={styles.whyCardText}>{item.text}</p>
               </div>

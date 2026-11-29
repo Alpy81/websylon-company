@@ -5,29 +5,29 @@ import styles from "./page.module.css";
 export const metadata: Metadata = {
   title: "Branchen",
   description:
-    "Maßgeschneiderte Weblösungen für verschiedene Branchen – von Start-ups bis Gesundheitswesen.",
+    "Maßgeschneiderte Web- und App-Lösungen für verschiedene Branchen – von Start-ups bis Gesundheitswesen.",
 };
 
 const branchen = [
   {
     icon: "🚀",
     title: "Start-ups",
-    text: "Von der Idee zur digitalen Realität. Wir entwickeln schnelle, moderne und skalierbare Web-Lösungen die mit Ihrem Unternehmen wachsen.",
+    text: "Von der Idee zur digitalen Realität. Wir entwickeln schnelle, moderne und skalierbare Web- und App-Lösungen, die mit Ihrem Unternehmen wachsen.",
   },
   {
     icon: "🛍️",
-    title: "E-Commerce",
-    text: "Online-Handel, Einzelhandel, Kaufhäuser, Drogerien & Lebensmittelmärkte – wir bauen Shops die verkaufen.",
+    title: "Handel",
+    text: "Einzelhandel, Fachgeschäfte, Drogerien & lokale Händler – mit einem starken Webauftritt, der Kunden anzieht.",
   },
   {
     icon: "🍽️",
     title: "Gastronomie",
-    text: "Restaurants, Cafés, Fast-Food Ketten & Imbissstände – mit Online-Reservierung, Speisekarte und mehr.",
+    text: "Restaurants, Cafés, Fast-Food Ketten & Imbissstände – mit Reservierung, Speisekarte und mehr.",
   },
   {
     icon: "🏢",
     title: "Immobilien",
-    text: "Professionelle Präsentation für Makler mit Objekt-Showcases, virtuellen Touren und Kontaktformularen.",
+    text: "Professionelle Präsentation für Makler mit Objekt-Showcases, Rundgängen und Kontaktformularen.",
   },
   {
     icon: "⚖️",
@@ -42,7 +42,7 @@ const branchen = [
   {
     icon: "💇",
     title: "Beauty & Wellness",
-    text: "Friseure, Kosmetikstudios, Massagesalons & Solarien – mit Online-Buchung und professionellem Auftritt.",
+    text: "Friseure, Kosmetikstudios, Massagesalons & Solarien – mit Terminbuchung und professionellem Auftritt.",
   },
   {
     icon: "⚕️",
@@ -52,7 +52,7 @@ const branchen = [
   {
     icon: "🏛️",
     title: "Öffentliche Einrichtungen",
-    text: "Stadtämter, Polizei, Feuerwehr & Museen – zugänglich, informativ und bürgerfreundlich gestaltet.",
+    text: "Gemeinden, Museen, Verbände & Vereine – zugänglich, informativ und bürgerfreundlich gestaltet.",
   },
   {
     icon: "🔨",
@@ -87,9 +87,9 @@ export default function Branchen() {
             <span className={styles.heroTitleAccent}>unsere Stärke</span>
           </h1>
           <p className={styles.heroSubtext}>
-            Maßgeschneiderte Weblösungen für verschiedene Branchen – wir kennen
-            die Anforderungen Ihres Marktes und entwickeln digitale Auftritte
-            die wirklich überzeugen.
+            Maßgeschneiderte Web- und App-Lösungen für verschiedene Branchen –
+            wir kennen die Anforderungen Ihres Marktes und entwickeln digitale
+            Auftritte, die wirklich überzeugen.
           </p>
         </div>
       </section>
