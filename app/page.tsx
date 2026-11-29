@@ -106,7 +106,13 @@ export default function Home() {
           <div className={styles.heroContent}>
             <div className={styles.heroBadge}>
               <span className={styles.heroBadgeDot} />
-              Professionelle Web & App-Entwicklung
+              <span className={styles.heroBadgeText}>
+                Professionelle
+                <br className={styles.heroBadgeBreak} />{" "}
+                <span className={styles.heroBadgeNoWrap}>
+                  Web & App-Entwicklung
+                </span>
+              </span>
             </div>
             <h1 className={styles.heroTitle}>
               Webseiten <br></br>und Apps, <br></br>die{" "}

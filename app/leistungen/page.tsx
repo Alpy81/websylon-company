@@ -213,7 +213,8 @@ export default function Leistungen() {
             Was wir bieten
           </div>
           <h1 className={styles.heroTitle}>
-            Full-Service Web & App-Entwicklung <br />
+            Full-Service Web &{" "}
+            <span className={styles.noWrap}>App-Entwicklung</span> <br />
             <span className={styles.heroTitleAccent}>aus einer Hand</span>
           </h1>
           <p className={styles.heroSubtext}>

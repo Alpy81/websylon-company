@@ -1192,6 +1192,15 @@
    RESPONSIVE
    ============================================ */
 
+/* Hero-Badge: "Web & App-Entwicklung" nicht trennen */
+.heroBadgeNoWrap {
+  white-space: nowrap;
+}
+
+.heroBadgeBreak {
+  display: none;
+}
+
 @media (max-width: 1024px) {
   .heroInner {
     grid-template-columns: 1fr;
@@ -1332,10 +1341,6 @@
     transform: translateY(-4px);
   }
 
-  .warumStats {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
   .branchenGrid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1373,6 +1378,18 @@
   .heroContent {
     align-items: center;
     text-align: center;
+  }
+
+  .heroBadgeDot {
+    display: none;
+  }
+
+  .heroBadgeText {
+    text-align: center;
+  }
+
+  .heroBadgeBreak {
+    display: block;
   }
 
   .heroSubtext {
