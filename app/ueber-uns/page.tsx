@@ -104,7 +104,12 @@ export default function UeberUns() {
               Aus Ihrer Idee entsteht eine digitale Lösung, die nicht nur
               technisch überzeugt, sondern echten Mehrwert schafft – ob als
               Website oder als App. Dabei richten wir uns konsequent nach Ihren
-              individuellen Vorstellungen.
+              individuellen Vorstellungen. So entsteht ein digitaler Auftritt,
+              der zu Ihrer Marke passt und Ihre Kunden überzeugt. Dabei legen
+              wir Wert auf klare Absprachen, saubere Umsetzung und Ergebnisse,
+              auf die Sie sich verlassen können. Ihr Erfolg ist unser Antrieb –
+              von der ersten Idee bis zum fertigen Ergebnis. Lassen Sie uns
+              gemeinsam herausfinden, was für Ihr Vorhaben möglich ist.
             </p>
           </div>
 

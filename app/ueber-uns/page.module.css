@@ -392,6 +392,14 @@
 }
 
 @media (max-width: 768px) {
+  .hero {
+    padding-bottom: var(--space-8);
+  }
+
+  .intro {
+    padding-top: var(--space-8);
+  }
+
   .techGrid {
     grid-template-columns: 1fr;
   }

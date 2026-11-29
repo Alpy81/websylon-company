@@ -220,10 +220,15 @@
 
   .hero {
     padding-top: calc(80px + var(--space-16)); /* ← NEU */
+    padding-bottom: var(--space-8);
+  }
+
+  .grid {
+    padding-top: var(--space-8);
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .gridInner {
     grid-template-columns: 1fr;
   }
