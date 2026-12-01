@@ -1288,6 +1288,10 @@
     padding-inline: var(--space-6);
   }
 
+  .heroGrid {
+    display: none;
+  }
+
   .heroGlobe {
     width: 240px;
     height: 240px;
