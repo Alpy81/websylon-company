@@ -257,7 +257,7 @@ export default function Home() {
             {[
               {
                 icon: "🚀",
-                title: "Start-ups",
+                title: "Start-Ups",
                 text: "Von der Idee zur digitalen Realität. Schnell, modern und skalierbar.",
               },
               {

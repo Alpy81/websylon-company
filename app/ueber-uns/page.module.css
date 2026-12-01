@@ -149,12 +149,14 @@
   box-shadow: var(--shadow-md);
 }
 
-.highlightIcon {
-  font-size: 2.5rem;
+.highlightHead {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-6);
 }
 
 .highlightTitle {
-  font-size: var(--text-large);
+  font-size: var(--text-xl);
   font-weight: 600;
   color: #8cefb9;
 }
@@ -398,6 +400,19 @@
 
   .intro {
     padding-top: var(--space-8);
+    padding-bottom: var(--space-12);
+  }
+
+  .mission {
+    padding-top: var(--space-12);
+  }
+
+  .why {
+    padding-bottom: var(--space-10);
+  }
+
+  .cta {
+    padding-top: var(--space-10);
   }
 
   .techGrid {
@@ -410,6 +425,10 @@
 
   .heroTitle {
     font-size: var(--text-3xl);
+  }
+
+  .highlightTitle {
+    font-size: var(--text-xl);
   }
 }
 

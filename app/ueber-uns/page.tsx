@@ -95,9 +95,9 @@ export default function UeberUns() {
       <section className={styles.intro}>
         <div className={styles.introInner}>
           <div className={styles.introText}>
-            <span className={styles.sectionLabel}>Wer wir sind</span>
             <h2 className={styles.sectionTitle}>
-              Technologie trifft Leidenschaft
+              Technologie trifft{" "}
+              <span className={styles.heroTitleAccent}>Leidenschaft</span>
             </h2>
             <p className={styles.sectionText}>
               <strong>XYLIVIATEC</strong> verbindet Technik mit Leidenschaft:
@@ -115,8 +115,9 @@ export default function UeberUns() {
 
           <div className={styles.highlights}>
             <div className={styles.highlightBox}>
-              <span className={styles.highlightIcon}>🏆</span>
-              <h3 className={styles.highlightTitle}>Langjährige Expertise</h3>
+              <div className={styles.highlightHead}>
+                <h3 className={styles.highlightTitle}>Langjährige Expertise</h3>
+              </div>
               <p className={styles.highlightText}>
                 Wir bringen eine langjährige Erfahrung in der IT mit – von
                 klassischer Webentwicklung bis zur plattformübergreifenden
@@ -124,10 +125,11 @@ export default function UeberUns() {
               </p>
             </div>
             <div className={styles.highlightBox}>
-              <span className={styles.highlightIcon}>💡</span>
-              <h3 className={styles.highlightTitle}>
-                Innovation mit Präzision
-              </h3>
+              <div className={styles.highlightHead}>
+                <h3 className={styles.highlightTitle}>
+                  Innovation mit Präzision
+                </h3>
+              </div>
               <p className={styles.highlightText}>
                 Web- und App-Entwicklung ist nicht nur unser Beruf – es ist
                 unsere Passion. Wir setzen Ihre Wünsche mit Hingabe und
@@ -164,7 +166,8 @@ export default function UeberUns() {
           <div className={styles.techHeader}>
             <span className={styles.sectionLabel}>Technologie-Stack</span>
             <h2 className={styles.sectionTitle}>
-              Die Technologien hinter Ihrem Erfolg
+              Die Technologien hinter Ihrem{" "}
+              <span className={styles.heroTitleAccent}>Erfolg</span>
             </h2>
             <p className={styles.techIntro}>
               Als Kunde müssen Sie kein Entwickler sein – aber Sie sollten

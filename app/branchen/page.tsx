@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const branchen = [
   {
     icon: "🚀",
-    title: "Start-ups",
+    title: "Start-Ups",
     text: "Von der Idee zur digitalen Realität. Wir entwickeln schnelle, moderne und skalierbare Web- und App-Lösungen, die mit Ihrem Unternehmen wachsen.",
   },
   {

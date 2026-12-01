@@ -87,7 +87,7 @@
   max-width: var(--container-wide);
   margin-inline: auto;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: var(--space-8);
 }
 
@@ -106,6 +106,13 @@
   overflow: hidden;
 }
 
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
 /* NEU: Leistungs-Icon */
 .cardIcon {
   display: flex;
@@ -117,7 +124,7 @@
   background: rgba(140, 239, 185, 0.08);
   border: 1px solid rgba(140, 239, 185, 0.18);
   color: var(--color-primary);
-  margin-bottom: var(--space-4);
+  flex-shrink: 0;
 }
 
 .card::before {
@@ -154,7 +161,7 @@
   color: var(--color-text-primary);
   line-height: 1.2;
   letter-spacing: -0.01em;
-  margin-bottom: var(--space-3);
+  min-width: 0;
 }
 
 .cardDesc {
@@ -383,10 +390,6 @@
 
 /* --- Responsive --- */
 @media (max-width: 1024px) {
-  .gridInner {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .prozessGrid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -396,11 +399,14 @@
   }
 }
 
-@media (max-width: 768px) {
+/* Unter 900px: eine Spalte, damit die Titel nicht umbrechen */
+@media (max-width: 899px) {
   .gridInner {
     grid-template-columns: 1fr;
   }
+}
 
+@media (max-width: 768px) {
   .prozessGrid {
     grid-template-columns: 1fr;
   }
@@ -411,6 +417,13 @@
 
   .hero {
     padding-top: calc(80px + var(--space-16)); /* ← NEU */
+  }
+}
+
+/* Titel in den Karten nicht umbrechen (außer auf sehr kleinen Handys) */
+@media (min-width: 481px) {
+  .cardTitle {
+    white-space: nowrap;
   }
 }
 

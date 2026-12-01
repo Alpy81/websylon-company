@@ -233,5 +233,10 @@
 
   .hero {
     padding-top: calc(80px + var(--space-16)); /* ← NEU */
+    padding-bottom: var(--space-8);
+  }
+
+  .faqSection {
+    padding-top: var(--space-8);
   }
 }

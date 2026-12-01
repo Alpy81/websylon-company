@@ -52,10 +52,10 @@ const projekte = [
   },
   {
     type: "soon",
-    icon: "🛍️",
-    tag: "E-Commerce",
-    title: "Online-Shop",
-    text: "Vollständiger E-Commerce Shop mit Payment-Integration.",
+    icon: "⚕️",
+    tag: "Gesundheitswesen",
+    title: "Arztpraxis",
+    text: "DSGVO-konforme Website einer Arztpraxis mit Online-Terminbuchung.",
   },
 ];
 
@@ -74,13 +74,6 @@ const projekte = [
     tag: "Immobilien",
     title: "Immobilienmakler",
     text: "Professionelle Präsentation mit Objekt-Showcases und Kontaktformularen.",
-  },
-  {
-    type: "soon",
-    icon: "⚕️",
-    tag: "Gesundheitswesen",
-    title: "Arztpraxis",
-    text: "DSGVO-konforme Website mit Online-Terminbuchung.",
   },
   {
     type: "soon",

@@ -120,7 +120,7 @@ const leistungen = [
   {
     id: "fullstack",
     icon: <IconCode />,
-    title: "Full-Stack Developing",
+    title: "Full-Stack Development",
     desc: "Skalierbare Web-Applikationen vom Frontend bis hin zum Backend – mit modernsten Technologien, sauberem Code sowie maximaler Performance ausgestattet.",
     features: [
       "React, Vue, Next.js",
@@ -229,8 +229,10 @@ export default function Leistungen() {
           {leistungen.map(({ id, icon, title, desc, features }) => (
             <div key={id} id={id} className={styles.card}>
               <div className={styles.cardHeader}>
-                <span className={styles.cardIcon}>{icon}</span>
-                <h2 className={styles.cardTitle}>{title}</h2>
+                <div className={styles.cardHead}>
+                  <span className={styles.cardIcon}>{icon}</span>
+                  <h2 className={styles.cardTitle}>{title}</h2>
+                </div>
                 <p className={styles.cardDesc}>{desc}</p>
               </div>
               <ul className={styles.cardFeatures}>
