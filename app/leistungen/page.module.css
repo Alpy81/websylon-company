@@ -165,7 +165,7 @@
 }
 
 .cardDesc {
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
   color: var(--color-text-secondary);
   line-height: 1.8;
   opacity: 0.85;
