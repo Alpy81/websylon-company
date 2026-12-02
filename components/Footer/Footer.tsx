@@ -137,7 +137,7 @@ export default function Footer() {
                 <span className={styles.contactIcon}>
                   <MailIcon />
                 </span>
-                info@web-sylon.de
+                info@xyliviatec.de
               </a>
               <a href="tel:+491718317348" className={styles.contactLink}>
                 <span className={styles.contactIcon}>
